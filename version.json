@@ -1,7 +1,7 @@
 {
-  "version": "1.5",
-  "build": 6,
-  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.5.ipa",
-  "sha256": "a372cded21e83b4901ebf2340bdcf880855abcf82aee47f496587fd4a5b62cf9",
-  "notes": "Busca versões novas sozinho, engrenagem no mapa e correção na notificação do código."
+  "version": "1.6",
+  "build": 7,
+  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.6.ipa",
+  "sha256": "3ec5ec1e9be2b038eadffadf74f81247a3c655ec5723adba185fd26de404e922",
+  "notes": "Corrige o emparelhamento que caía no meio e mostra a versão instalada na Configuração."
 }
