@@ -1,20 +1,20 @@
 {
-  "version": "1.8.1",
-  "build": 11,
-  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.8.1.ipa",
-  "sha256": "009ddc1ae4496cdf1eb41606a1075ac9afda5a9ed58be26e0d40e4a651f87736",
-  "notes": "Tela de login nova, com o Google em um toque, e um botão para procurar atualização em Configuração.",
+  "version": "1.8.2",
+  "build": 12,
+  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.8.2.ipa",
+  "sha256": "f4ad437c491e6b3b07bbc1eaf782fd35fab2e396b557f323d1ed7bf5236ba49e",
+  "notes": "Corrige a tela de login, que às vezes fechava sozinha ou ficava aberta, e avisa quando falta autorizar o iPhone.",
   "translations": {
-    "en": "A new sign-in screen, with Google in one tap, and a button to check for updates in the setup screen.",
-    "es": "Nueva pantalla de acceso, con Google en un toque, y un botón para buscar actualizaciones en Configuración.",
-    "fr": "Nouvel écran de connexion, avec Google en un geste, et un bouton pour rechercher les mises à jour dans la configuration.",
-    "de": "Neuer Anmeldebildschirm, mit Google in einem Tipp, und eine Taste für die Update-Suche in der Einrichtung.",
-    "it": "Nuova schermata di accesso, con Google in un tocco, e un pulsante per cercare aggiornamenti nella configurazione.",
-    "ru": "Новый экран входа, через Google в одно касание, и кнопка проверки обновлений в настройке.",
-    "tr": "Google ile tek dokunuşta giriş sunan yeni bir giriş ekranı ve kurulum ekranında güncelleme denetleme düğmesi.",
-    "ar": "شاشة دخول جديدة، مع Google بلمسة واحدة، وزر للبحث عن التحديثات في شاشة الإعداد.",
-    "ja": "サインイン画面が新しくなり、Googleにワンタップで対応。設定画面にアップデート確認ボタンも追加しました。",
-    "ko": "Google로 한 번에 로그인하는 새 로그인 화면과 설정 화면의 업데이트 확인 버튼을 추가했습니다.",
-    "zh-Hans": "全新登录界面，可一键使用 Google 登录；设置页面新增检查更新按钮。"
+    "en": "Fixes the sign-in screen, which sometimes closed by itself or stayed open, and tells you when your iPhone still needs authorizing.",
+    "es": "Corrige la pantalla de acceso, que a veces se cerraba sola o se quedaba abierta, y avisa cuando falta autorizar el iPhone.",
+    "fr": "Corrige l’écran de connexion, qui se fermait parfois tout seul ou restait ouvert, et indique quand l’iPhone doit encore être autorisé.",
+    "de": "Behebt den Anmeldebildschirm, der sich manchmal von selbst schloss oder offen blieb, und zeigt an, wenn dein iPhone noch autorisiert werden muss.",
+    "it": "Corregge la schermata di accesso, che a volte si chiudeva da sola o restava aperta, e avvisa quando manca l’autorizzazione dell’iPhone.",
+    "ru": "Исправлен экран входа, который иногда закрывался сам или оставался открытым. Приложение подскажет, если iPhone ещё не авторизован.",
+    "tr": "Bazen kendiliğinden kapanan veya açık kalan giriş ekranı düzeltildi. iPhone’un yetkilendirilmesi gerektiğinde uygulama haber verir.",
+    "ar": "إصلاح شاشة الدخول التي كانت تُغلق وحدها أو تبقى مفتوحة أحيانًا، وينبهك التطبيق إذا لم يُسمح للـ iPhone بعد.",
+    "ja": "サインイン画面が勝手に閉じたり開いたままになる問題を修正。iPhoneの認証が必要なときもお知らせします。",
+    "ko": "로그인 화면이 저절로 닫히거나 계속 열려 있던 문제를 수정했습니다. iPhone 승인이 필요하면 알려 줍니다.",
+    "zh-Hans": "修复登录界面有时自动关闭或无法关闭的问题，并在 iPhone 尚未授权时提示。"
   }
 }
