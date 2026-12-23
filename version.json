@@ -1,20 +1,20 @@
 {
-  "version": "1.7",
-  "build": 8,
-  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.7.ipa",
-  "sha256": "c51b6b3960b25a9baddc55414f8aad525e3493ba6c56599a3d18ba04d37e8b43",
-  "notes": "O Pino agora fala 12 idiomas e segue o idioma do iPhone.",
+  "version": "1.7.1",
+  "build": 9,
+  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.7.1.ipa",
+  "sha256": "3b69dee28c40128a2cbb11382a988cfdebddf5f9974179dc899439c55fd9482f",
+  "notes": "Corrige o erro \"Não encontrei a assinatura deste app\" ao reinstalar e atualizar.",
   "translations": {
-    "en": "Pino now speaks 12 languages and follows your iPhone’s language.",
-    "es": "Pino ahora habla 12 idiomas y sigue el idioma del iPhone.",
-    "fr": "Pino parle maintenant 12 langues et suit celle de l’iPhone.",
-    "de": "Pino spricht jetzt 12 Sprachen und folgt der Sprache des iPhone.",
-    "it": "Pino ora parla 12 lingue e segue quella dell’iPhone.",
-    "ru": "Pino теперь говорит на 12 языках и использует язык iPhone.",
-    "tr": "Pino artık 12 dil konuşuyor ve iPhone’un dilini kullanıyor.",
-    "ar": "يدعم Pino الآن 12 لغة ويتبع لغة iPhone.",
-    "ja": "Pinoが12言語に対応し、iPhoneの言語に合わせて表示されます。",
-    "ko": "이제 Pino가 12개 언어를 지원하며 iPhone의 언어를 따릅니다.",
-    "zh-Hans": "Pino 现已支持 12 种语言，并跟随 iPhone 的语言。"
+    "en": "Fixes the “Could not find this app’s signature” error when reinstalling and updating.",
+    "es": "Corrige el error «No encontré la firma de esta app» al reinstalar y actualizar.",
+    "fr": "Corrige l’erreur « Signature de cette app introuvable » lors de la réinstallation et des mises à jour.",
+    "de": "Behebt den Fehler „Die Signatur dieser App wurde nicht gefunden“ beim Neuinstallieren und Aktualisieren.",
+    "it": "Corregge l’errore “Firma di questa app non trovata” durante reinstallazione e aggiornamento.",
+    "ru": "Исправлена ошибка «Подпись этого приложения не найдена» при переустановке и обновлении.",
+    "tr": "Yeniden yükleme ve güncellemedeki “Bu uygulamanın imzası bulunamadı” hatası düzeltildi.",
+    "ar": "إصلاح خطأ «لم يُعثر على توقيع هذا التطبيق» عند إعادة التثبيت والتحديث.",
+    "ja": "再インストールとアップデート時の「このアプリの署名が見つかりません」エラーを修正しました。",
+    "ko": "다시 설치하거나 업데이트할 때 나타나던 ‘이 앱의 서명을 찾을 수 없습니다’ 오류를 수정했습니다.",
+    "zh-Hans": "修复重新安装和更新时出现的“未找到此 App 的签名”错误。"
   }
 }
