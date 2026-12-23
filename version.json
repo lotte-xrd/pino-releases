@@ -1,20 +1,20 @@
 {
-  "version": "1.8",
-  "build": 10,
-  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.8.ipa",
-  "sha256": "984b1bd445a4b05214f83f1e470b1fdfa8800ffcb97fe16d4597c03babb7c0db",
-  "notes": "Agora o Pino usa a sua conta: entre com o Google ou com um código por e-mail e veja o plano e as horas em Configuração.",
+  "version": "1.8.1",
+  "build": 11,
+  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.8.1.ipa",
+  "sha256": "009ddc1ae4496cdf1eb41606a1075ac9afda5a9ed58be26e0d40e4a651f87736",
+  "notes": "Tela de login nova, com o Google em um toque, e um botão para procurar atualização em Configuração.",
   "translations": {
-    "en": "Pino now uses your account: sign in with Google or an email code, and see your plan and hours in the setup screen.",
-    "es": "Pino ahora usa tu cuenta: entra con Google o con un código por correo y mira tu plan y tus horas en Configuración.",
-    "fr": "Pino utilise désormais votre compte : connectez-vous avec Google ou un code par e-mail, et retrouvez votre forfait et vos heures dans la configuration.",
-    "de": "Pino nutzt jetzt dein Konto: Melde dich mit Google oder einem Code per E-Mail an und sieh Tarif und Stunden in der Einrichtung.",
-    "it": "Ora Pino usa il tuo account: accedi con Google o con un codice via e-mail e vedi piano e ore nella configurazione.",
-    "ru": "Теперь Pino работает с вашим аккаунтом: войдите через Google или по коду из письма и смотрите тариф и часы в настройке.",
-    "tr": "Pino artık hesabını kullanıyor: Google ile ya da e-posta koduyla giriş yap, planını ve saatlerini kurulum ekranında gör.",
-    "ar": "يستخدم Pino الآن حسابك: سجّل الدخول عبر Google أو برمز يصلك بالبريد، وشاهد خطتك وساعاتك في شاشة الإعداد.",
-    "ja": "Pinoがアカウントに対応しました。Googleまたはメールのコードでサインインし、設定画面でプランと残り時間を確認できます。",
-    "ko": "이제 Pino가 계정을 사용합니다. Google 또는 이메일 코드로 로그인하고 설정 화면에서 요금제와 시간을 확인하세요.",
-    "zh-Hans": "Pino 现已支持账户：使用 Google 或邮箱验证码登录，并在设置页面查看套餐和时长。"
+    "en": "A new sign-in screen, with Google in one tap, and a button to check for updates in the setup screen.",
+    "es": "Nueva pantalla de acceso, con Google en un toque, y un botón para buscar actualizaciones en Configuración.",
+    "fr": "Nouvel écran de connexion, avec Google en un geste, et un bouton pour rechercher les mises à jour dans la configuration.",
+    "de": "Neuer Anmeldebildschirm, mit Google in einem Tipp, und eine Taste für die Update-Suche in der Einrichtung.",
+    "it": "Nuova schermata di accesso, con Google in un tocco, e un pulsante per cercare aggiornamenti nella configurazione.",
+    "ru": "Новый экран входа, через Google в одно касание, и кнопка проверки обновлений в настройке.",
+    "tr": "Google ile tek dokunuşta giriş sunan yeni bir giriş ekranı ve kurulum ekranında güncelleme denetleme düğmesi.",
+    "ar": "شاشة دخول جديدة، مع Google بلمسة واحدة، وزر للبحث عن التحديثات في شاشة الإعداد.",
+    "ja": "サインイン画面が新しくなり、Googleにワンタップで対応。設定画面にアップデート確認ボタンも追加しました。",
+    "ko": "Google로 한 번에 로그인하는 새 로그인 화면과 설정 화면의 업데이트 확인 버튼을 추가했습니다.",
+    "zh-Hans": "全新登录界面，可一键使用 Google 登录；设置页面新增检查更新按钮。"
   }
 }
