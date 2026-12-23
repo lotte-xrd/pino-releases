@@ -1,20 +1,20 @@
 {
-  "version": "1.7.1",
-  "build": 9,
-  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.7.1.ipa",
-  "sha256": "3b69dee28c40128a2cbb11382a988cfdebddf5f9974179dc899439c55fd9482f",
-  "notes": "Corrige o erro \"Não encontrei a assinatura deste app\" ao reinstalar e atualizar.",
+  "version": "1.8",
+  "build": 10,
+  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.8.ipa",
+  "sha256": "984b1bd445a4b05214f83f1e470b1fdfa8800ffcb97fe16d4597c03babb7c0db",
+  "notes": "Agora o Pino usa a sua conta: entre com o Google ou com um código por e-mail e veja o plano e as horas em Configuração.",
   "translations": {
-    "en": "Fixes the “Could not find this app’s signature” error when reinstalling and updating.",
-    "es": "Corrige el error «No encontré la firma de esta app» al reinstalar y actualizar.",
-    "fr": "Corrige l’erreur « Signature de cette app introuvable » lors de la réinstallation et des mises à jour.",
-    "de": "Behebt den Fehler „Die Signatur dieser App wurde nicht gefunden“ beim Neuinstallieren und Aktualisieren.",
-    "it": "Corregge l’errore “Firma di questa app non trovata” durante reinstallazione e aggiornamento.",
-    "ru": "Исправлена ошибка «Подпись этого приложения не найдена» при переустановке и обновлении.",
-    "tr": "Yeniden yükleme ve güncellemedeki “Bu uygulamanın imzası bulunamadı” hatası düzeltildi.",
-    "ar": "إصلاح خطأ «لم يُعثر على توقيع هذا التطبيق» عند إعادة التثبيت والتحديث.",
-    "ja": "再インストールとアップデート時の「このアプリの署名が見つかりません」エラーを修正しました。",
-    "ko": "다시 설치하거나 업데이트할 때 나타나던 ‘이 앱의 서명을 찾을 수 없습니다’ 오류를 수정했습니다.",
-    "zh-Hans": "修复重新安装和更新时出现的“未找到此 App 的签名”错误。"
+    "en": "Pino now uses your account: sign in with Google or an email code, and see your plan and hours in the setup screen.",
+    "es": "Pino ahora usa tu cuenta: entra con Google o con un código por correo y mira tu plan y tus horas en Configuración.",
+    "fr": "Pino utilise désormais votre compte : connectez-vous avec Google ou un code par e-mail, et retrouvez votre forfait et vos heures dans la configuration.",
+    "de": "Pino nutzt jetzt dein Konto: Melde dich mit Google oder einem Code per E-Mail an und sieh Tarif und Stunden in der Einrichtung.",
+    "it": "Ora Pino usa il tuo account: accedi con Google o con un codice via e-mail e vedi piano e ore nella configurazione.",
+    "ru": "Теперь Pino работает с вашим аккаунтом: войдите через Google или по коду из письма и смотрите тариф и часы в настройке.",
+    "tr": "Pino artık hesabını kullanıyor: Google ile ya da e-posta koduyla giriş yap, planını ve saatlerini kurulum ekranında gör.",
+    "ar": "يستخدم Pino الآن حسابك: سجّل الدخول عبر Google أو برمز يصلك بالبريد، وشاهد خطتك وساعاتك في شاشة الإعداد.",
+    "ja": "Pinoがアカウントに対応しました。Googleまたはメールのコードでサインインし、設定画面でプランと残り時間を確認できます。",
+    "ko": "이제 Pino가 계정을 사용합니다. Google 또는 이메일 코드로 로그인하고 설정 화면에서 요금제와 시간을 확인하세요.",
+    "zh-Hans": "Pino 现已支持账户：使用 Google 或邮箱验证码登录，并在设置页面查看套餐和时长。"
   }
 }
