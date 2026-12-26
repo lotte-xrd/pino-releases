@@ -1,20 +1,20 @@
 {
-  "version": "1.8.2",
-  "build": 12,
-  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.8.2.ipa",
-  "sha256": "f4ad437c491e6b3b07bbc1eaf782fd35fab2e396b557f323d1ed7bf5236ba49e",
-  "notes": "Corrige a tela de login, que às vezes fechava sozinha ou ficava aberta, e avisa quando falta autorizar o iPhone.",
+  "version": "1.8.3",
+  "build": 13,
+  "url": "https://raw.githubusercontent.com/lotte-xrd/pino-releases/main/Pino-1.8.3.ipa",
+  "sha256": "d7ddc3da8864464724ed8375464f24dceab6119dd84eb0fd8374fd6ed0043aac",
+  "notes": "Melhorias internas: o Pino agora conta, de forma anônima, em quantos iPhones está instalado.",
   "translations": {
-    "en": "Fixes the sign-in screen, which sometimes closed by itself or stayed open, and tells you when your iPhone still needs authorizing.",
-    "es": "Corrige la pantalla de acceso, que a veces se cerraba sola o se quedaba abierta, y avisa cuando falta autorizar el iPhone.",
-    "fr": "Corrige l’écran de connexion, qui se fermait parfois tout seul ou restait ouvert, et indique quand l’iPhone doit encore être autorisé.",
-    "de": "Behebt den Anmeldebildschirm, der sich manchmal von selbst schloss oder offen blieb, und zeigt an, wenn dein iPhone noch autorisiert werden muss.",
-    "it": "Corregge la schermata di accesso, che a volte si chiudeva da sola o restava aperta, e avvisa quando manca l’autorizzazione dell’iPhone.",
-    "ru": "Исправлен экран входа, который иногда закрывался сам или оставался открытым. Приложение подскажет, если iPhone ещё не авторизован.",
-    "tr": "Bazen kendiliğinden kapanan veya açık kalan giriş ekranı düzeltildi. iPhone’un yetkilendirilmesi gerektiğinde uygulama haber verir.",
-    "ar": "إصلاح شاشة الدخول التي كانت تُغلق وحدها أو تبقى مفتوحة أحيانًا، وينبهك التطبيق إذا لم يُسمح للـ iPhone بعد.",
-    "ja": "サインイン画面が勝手に閉じたり開いたままになる問題を修正。iPhoneの認証が必要なときもお知らせします。",
-    "ko": "로그인 화면이 저절로 닫히거나 계속 열려 있던 문제를 수정했습니다. iPhone 승인이 필요하면 알려 줍니다.",
-    "zh-Hans": "修复登录界面有时自动关闭或无法关闭的问题，并在 iPhone 尚未授权时提示。"
+    "en": "Internal improvements: Pino now anonymously counts how many iPhones it is installed on.",
+    "es": "Mejoras internas: Pino ahora cuenta de forma anónima en cuántos iPhone está instalado.",
+    "fr": "Améliorations internes : Pino compte désormais, de façon anonyme, le nombre d’iPhone sur lesquels il est installé.",
+    "de": "Interne Verbesserungen: Pino zählt jetzt anonym, auf wie vielen iPhones es installiert ist.",
+    "it": "Miglioramenti interni: Pino ora conta in forma anonima su quanti iPhone è installato.",
+    "ru": "Внутренние улучшения: Pino теперь анонимно считает, на скольких iPhone он установлен.",
+    "tr": "İç iyileştirmeler: Pino artık kaç iPhone’da yüklü olduğunu anonim olarak sayıyor.",
+    "ar": "تحسينات داخلية: يحسب Pino الآن، دون الكشف عن الهوية، عدد أجهزة iPhone المثبَّت عليها.",
+    "ja": "内部の改善：PinoがインストールされているiPhoneの台数を匿名で集計するようになりました。",
+    "ko": "내부 개선: 이제 Pino가 설치된 iPhone 수를 익명으로 집계합니다.",
+    "zh-Hans": "内部改进：Pino 现在会匿名统计已安装的 iPhone 数量。"
   }
 }
